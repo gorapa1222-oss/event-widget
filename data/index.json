@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-10 18:29",
- "today": "20261210",
+ "updated": "2026-12-11 14:50",
+ "today": "20261211",
  "regions": [
   {
    "code": "seoul",
    "name": "서울",
-   "count": 1402
+   "count": 1368
   },
   {
    "code": "busan",
    "name": "부산",
-   "count": 200
+   "count": 199
   },
   {
    "code": "daegu",
    "name": "대구",
-   "count": 167
+   "count": 159
   },
   {
    "code": "incheon",
    "name": "인천",
-   "count": 98
+   "count": 96
   },
   {
    "code": "gwangju",
    "name": "광주",
-   "count": 72
+   "count": 71
   },
   {
    "code": "daejeon",
    "name": "대전",
-   "count": 93
+   "count": 91
   },
   {
    "code": "ulsan",
@@ -45,12 +45,12 @@
   {
    "code": "gyeonggi",
    "name": "경기",
-   "count": 376
+   "count": 367
   },
   {
    "code": "gangwon",
    "name": "강원",
-   "count": 80
+   "count": 79
   },
   {
    "code": "chungbuk",
@@ -60,27 +60,27 @@
   {
    "code": "chungnam",
    "name": "충남",
-   "count": 56
+   "count": 52
   },
   {
    "code": "jeonbuk",
    "name": "전북",
-   "count": 64
+   "count": 61
   },
   {
    "code": "jeonnam",
    "name": "전남",
-   "count": 51
+   "count": 49
   },
   {
    "code": "gyeongbuk",
    "name": "경북",
-   "count": 66
+   "count": 63
   },
   {
    "code": "gyeongnam",
    "name": "경남",
-   "count": 78
+   "count": 77
   },
   {
    "code": "jeju",
