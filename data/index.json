@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 13:59",
+ "updated": "2026-12-19 20:54",
  "today": "20261219",
  "regions": [
   {
@@ -65,7 +65,7 @@
   {
    "code": "jeonbuk",
    "name": "전북",
-   "count": 50
+   "count": 51
   },
   {
    "code": "jeonnam",
@@ -80,7 +80,7 @@
   {
    "code": "gyeongnam",
    "name": "경남",
-   "count": 71
+   "count": 72
   },
   {
    "code": "jeju",
