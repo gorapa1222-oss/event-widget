@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20 13:49",
+ "updated": "2026-12-20 21:00",
  "today": "20261220",
  "regions": [
   {
    "code": "seoul",
    "name": "서울",
-   "count": 1141
+   "count": 1140
   },
   {
    "code": "busan",
