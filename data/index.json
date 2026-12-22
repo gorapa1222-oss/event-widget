@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-22 07:32",
+ "updated": "2026-12-22 15:36",
  "today": "20261222",
  "regions": [
   {
    "code": "seoul",
    "name": "서울",
-   "count": 1050
+   "count": 1072
   },
   {
    "code": "busan",
    "name": "부산",
-   "count": 145
+   "count": 146
   },
   {
    "code": "daegu",
@@ -30,12 +30,12 @@
   {
    "code": "daejeon",
    "name": "대전",
-   "count": 72
+   "count": 73
   },
   {
    "code": "ulsan",
    "name": "울산",
-   "count": 32
+   "count": 33
   },
   {
    "code": "sejong",
@@ -45,17 +45,17 @@
   {
    "code": "gyeonggi",
    "name": "경기",
-   "count": 262
+   "count": 263
   },
   {
    "code": "gangwon",
    "name": "강원",
-   "count": 54
+   "count": 55
   },
   {
    "code": "chungbuk",
    "name": "충북",
-   "count": 52
+   "count": 54
   },
   {
    "code": "chungnam",
