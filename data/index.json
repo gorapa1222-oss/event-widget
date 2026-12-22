@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 01:40",
+ "updated": "2026-12-23 07:58",
  "today": "20261223",
  "regions": [
   {
@@ -55,7 +55,7 @@
   {
    "code": "chungbuk",
    "name": "충북",
-   "count": 56
+   "count": 57
   },
   {
    "code": "chungnam",
@@ -70,7 +70,7 @@
   {
    "code": "jeonnam",
    "name": "전남",
-   "count": 30
+   "count": 31
   },
   {
    "code": "gyeongbuk",
@@ -80,7 +80,7 @@
   {
    "code": "gyeongnam",
    "name": "경남",
-   "count": 46
+   "count": 48
   },
   {
    "code": "jeju",
